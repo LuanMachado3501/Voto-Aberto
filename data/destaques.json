@@ -1,136 +1,126 @@
 {
- "gerado": "2026-11-23",
+ "gerado": "2026-11-30",
  "pesos": {
   "atencao": 0.7,
   "disputa": 0.3
  },
- "noticias_ok": false,
+ "noticias_ok": true,
  "itens": [
   {
-   "id": "2612908",
-   "titulo": "PDL 171/2026",
-   "ementa": "Susta os efeitos do Decreto nº 12.887, de 23 de março de 2026, que Amplia a Estação Ecológica de Taiamã, localizada nos Municípios de Cáceres e Poconé, Estado de Mato Grosso.",
+   "id": "2655570",
+   "titulo": "PLP 299/2026",
+   "ementa": "Altera a Lei Complementar nº?200, de 30 de agosto de 2023, a Lei Complementar nº?176, de 29 de dezembro de 2020, a Lei Complementar nº?235, de 27 de agosto de 2026, a Lei Complementar nº?224, de 26 de dezembro de 2025, a Lei nº?11.540, de 12 de novembro de 2007, e a Lei nº?9.796, de 5 de maio de 1999, para conferir ao Poder Executivo federal novos instrumentos de gestão, com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao desenvolvimento socioeconômico; e dá outras providências.",
    "placar": [
-    276,
-    139
+    353,
+    128
    ],
-   "votacoes": 1,
+   "votacoes": 9,
    "dividido": true,
    "aprovada": true,
-   "noticias": null,
-   "atencao": null,
-   "disputa": 0.675,
-   "indice": 20,
-   "data": "2026-07-14",
+   "noticias": 62,
+   "atencao": 1.0,
+   "disputa": 0.766,
+   "indice": 93,
+   "data": "2026-11-24",
    "nome": null,
    "partidos": [
     [
      "PL",
-     83,
-     1
+     7,
+     86
     ],
     [
      "PT",
-     0,
-     55
+     64,
+     0
     ],
     [
      "UNIÃO",
-     35,
-     5
+     44,
+     6
     ],
     [
      "PSD",
-     33,
-     6
-    ],
-    [
-     "REPUBLICANOS",
-     34,
-     1
+     42,
+     5
     ],
     [
      "PP",
-     32,
-     3
+     33,
+     12
+    ],
+    [
+     "REPUBLICANOS",
+     36,
+     4
     ],
     [
      "MDB",
-     21,
-     2
+     33,
+     4
     ],
     [
      "PODE",
-     9,
-     10
-    ],
-    [
-     "PSOL",
-     0,
-     13
-    ],
-    [
-     "PSDB",
-     12,
-     1
+     23,
+     4
     ],
     [
      "PSB",
-     1,
-     11
+     17,
+     0
     ],
     [
-     "PCdoB",
-     0,
-     11
-    ],
-    [
-     "PDT",
-     0,
-     9
-    ],
-    [
-     "PV",
-     0,
-     6
-    ],
-    [
-     "AVANTE",
-     4,
+     "PSDB",
+     15,
      1
     ],
     [
-     "SOLIDARIEDADE",
-     4,
+     "PDT",
+     9,
+     0
+    ],
+    [
+     "PCdoB",
+     9,
+     0
+    ],
+    [
+     "PV",
+     6,
      0
     ],
     [
      "NOVO",
+     0,
+     5
+    ],
+    [
+     "AVANTE",
      4,
      0
     ],
     [
-     "REDE",
-     0,
-     3
+     "PRD",
+     3,
+     0
     ],
     [
-     "PRD",
+     "REDE",
+     3,
+     0
+    ],
+    [
+     "SOLIDARIEDADE",
+     3,
+     0
+    ],
+    [
+     "CIDADANIA",
      2,
      0
     ],
     [
      "MISSÃO",
-     1,
-     0
-    ],
-    [
-     "CIDADANIA",
-     1,
-     0
-    ],
-    [
-     "DC",
      0,
      1
     ]
@@ -140,170 +130,170 @@
      [
       "Nikolas Ferreira",
       "PL-MG",
-      "Sim"
+      "Não"
      ],
      [
       "André Fernandes",
       "PL-CE",
-      "Sim"
+      "Não"
      ],
      [
       "Julia Zanatta",
       "PL-SC",
-      "Sim"
+      "Não"
      ],
      [
       "Kim Kataguiri",
       "MISSÃO-SP",
-      "Sim"
+      "Não"
      ]
     ],
     "esquerda": [
      [
       "Erika Hilton",
       "PSOL-SP",
-      "Não"
+      "Abstenção"
      ],
      [
       "Sâmia Bomfim",
       "PSOL-SP",
-      "Não"
+      "Obstrução"
      ],
      [
       "Tabata Amaral",
       "PSB-SP",
-      "Não"
+      "Sim"
      ],
      [
       "Fernanda Melchionna",
       "PSOL-RS",
-      "Não"
+      "Obstrução"
      ]
     ]
    }
   },
   {
-   "id": "2525620",
-   "titulo": "PL 2898/2025",
-   "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, que \"dispõe sobre as infrações e sanções administrativas ao meio ambiente, estabelece o processo administrativo federal para apuração destas infrações, e dá outras providências\", para estabelecer regime especial de sanções para pequenos produtores rurais que produzam para subsistência.",
+   "id": "2394518",
+   "titulo": "PL 4887/2023",
+   "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
    "placar": [
-    305,
-    112
+    320,
+    102
    ],
    "votacoes": 1,
    "dividido": true,
    "aprovada": true,
-   "noticias": null,
-   "atencao": null,
-   "disputa": 0.609,
-   "indice": 18,
-   "data": "2026-07-02",
+   "noticias": 9,
+   "atencao": 0.556,
+   "disputa": 0.582,
+   "indice": 56,
+   "data": "2026-11-25",
    "nome": null,
    "partidos": [
     [
      "PL",
-     83,
-     1
+     5,
+     75
     ],
     [
      "PT",
-     0,
-     59
+     61,
+     0
     ],
     [
      "UNIÃO",
      37,
-     3
+     6
     ],
     [
      "PP",
-     36,
-     2
+     31,
+     8
     ],
     [
      "PSD",
-     33,
-     4
+     39,
+     0
     ],
     [
      "REPUBLICANOS",
-     28,
+     32,
      1
     ],
     [
      "PODE",
-     22,
-     3
+     20,
+     4
     ],
     [
      "MDB",
-     18,
+     17,
      4
     ],
     [
      "PSB",
-     12,
-     3
+     15,
+     0
     ],
     [
      "PSDB",
-     14,
-     1
+     15,
+     0
     ],
     [
      "PSOL",
-     0,
-     13
-    ],
-    [
-     "PDT",
-     9,
+     13,
      0
     ],
     [
      "PCdoB",
-     0,
-     8
+     8,
+     0
+    ],
+    [
+     "PDT",
+     6,
+     0
     ],
     [
      "PV",
-     0,
-     5
-    ],
-    [
-     "NOVO",
-     5,
+     6,
      0
     ],
     [
      "AVANTE",
-     3,
-     1
+     5,
+     0
     ],
     [
-     "REDE",
+     "NOVO",
      0,
-     3
+     4
     ],
     [
      "SOLIDARIEDADE",
-     3,
+     4,
+     0
+    ],
+    [
+     "PRD",
+     2,
+     0
+    ],
+    [
+     "REDE",
+     2,
+     0
+    ],
+    [
+     "MISSÃO",
+     1,
      0
     ],
     [
      "CIDADANIA",
      1,
      0
-    ],
-    [
-     "MISSÃO",
-     1,
-     0
-    ],
-    [
-     "PRD",
-     0,
-     1
     ]
    ],
    "nomes": {
@@ -311,17 +301,17 @@
      [
       "Nikolas Ferreira",
       "PL-MG",
-      "Sim"
+      "Não"
      ],
      [
       "André Fernandes",
       "PL-CE",
-      "Sim"
+      "Não"
      ],
      [
       "Julia Zanatta",
-      "PL-SC",
-      "Sim"
+      "",
+      "não votou"
      ],
      [
       "Kim Kataguiri",
@@ -333,364 +323,87 @@
      [
       "Erika Hilton",
       "PSOL-SP",
-      "Não"
+      "Sim"
      ],
      [
       "Sâmia Bomfim",
       "PSOL-SP",
-      "Não"
+      "Sim"
      ],
      [
       "Tabata Amaral",
       "PSB-SP",
-      "Não"
+      "Sim"
      ],
      [
       "Fernanda Melchionna",
       "PSOL-RS",
-      "Não"
+      "Sim"
      ]
     ]
    }
   },
   {
-   "id": "2642167",
-   "titulo": "PL 4921/2026",
-   "ementa": "Dispõe sobre a transformação de cargos vagos no quadro permanente do Tribunal Regional do Trabalho da 18 Região, sem aumento de despesas.",
+   "id": "2645346",
+   "titulo": "PDL 995/2026",
+   "ementa": "Escolhe o Senhor Rodrigo Otávio Soares Pacheco para o cargo de Ministro do Tribunal de Contas da União, nos termos do inciso II do § 2º do art. 73 da Constituição Federal, do inciso II do art. 105 da Lei nº 8.443, de 16 de julho de 1992, e do art. 2º do Decreto Legislativo nº 6, de 1993.",
    "placar": [
-    320,
-    67
-   ],
-   "votacoes": 1,
-   "dividido": true,
-   "aprovada": true,
-   "noticias": null,
-   "atencao": null,
-   "disputa": 0.513,
-   "indice": 15,
-   "data": "2026-09-01",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     43,
-     30
-    ],
-    [
-     "PT",
-     51,
-     0
-    ],
-    [
-     "UNIÃO",
-     36,
-     3
-    ],
-    [
-     "PP",
-     24,
-     11
-    ],
-    [
-     "PSD",
-     28,
-     4
-    ],
-    [
-     "MDB",
-     23,
-     5
-    ],
-    [
-     "REPUBLICANOS",
-     26,
-     2
-    ],
-    [
-     "PODE",
-     15,
-     6
-    ],
-    [
-     "PSB",
-     15,
-     0
-    ],
-    [
-     "PSDB",
-     14,
-     1
-    ],
-    [
-     "PSOL",
-     10,
-     0
-    ],
-    [
-     "PCdoB",
-     10,
-     0
-    ],
-    [
-     "PDT",
-     9,
-     0
-    ],
-    [
-     "PV",
-     5,
-     0
-    ],
-    [
-     "AVANTE",
-     4,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     4
-    ],
-    [
-     "REDE",
-     3,
-     0
-    ],
-    [
-     "SOLIDARIEDADE",
-     2,
-     0
-    ],
-    [
-     "DC",
-     1,
-     0
-    ],
-    [
-     "MISSÃO",
-     0,
-     1
-    ],
-    [
-     "PRD",
-     1,
-     0
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "",
-      "não votou"
-     ],
-     [
-      "André Fernandes",
-      "",
-      "não votou"
-     ],
-     [
-      "Julia Zanatta",
-      "PL-SC",
-      "Não"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Não"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "",
-      "não votou"
-     ]
-    ]
-   }
-  },
-  {
-   "id": "2236186",
-   "titulo": "PLP 281/2019",
-   "ementa": "Dispõe sobre os regimes de resolução das instituições autorizadas a funcionar pelo Banco Central do Brasil, pela Superintendência de Seguros Privados e pela Comissão de Valores Mobiliários.",
-   "placar": [
-    252,
-    176
+    404,
+    61
    ],
    "votacoes": 1,
    "dividido": false,
-   "aprovada": false,
-   "noticias": null,
-   "atencao": null,
-   "disputa": 0.451,
-   "indice": 14,
-   "data": "2026-10-14",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     77,
-     3
-    ],
-    [
-     "PT",
-     0,
-     61
-    ],
-    [
-     "PSD",
-     31,
-     9
-    ],
-    [
-     "UNIÃO",
-     9,
-     30
-    ],
-    [
-     "REPUBLICANOS",
-     33,
-     3
-    ],
-    [
-     "PP",
-     30,
-     4
-    ],
-    [
-     "MDB",
-     27,
-     5
-    ],
-    [
-     "PODE",
-     16,
-     6
-    ],
-    [
-     "PSDB",
-     15,
-     0
-    ],
-    [
-     "PSB",
-     1,
-     13
-    ],
-    [
-     "PSOL",
-     0,
-     12
-    ],
-    [
-     "PCdoB",
-     0,
-     10
-    ],
-    [
-     "PDT",
-     1,
-     7
-    ],
-    [
-     "PV",
-     0,
-     6
-    ],
-    [
-     "AVANTE",
-     4,
-     1
-    ],
-    [
-     "NOVO",
-     4,
-     0
-    ],
-    [
-     "REDE",
-     0,
-     3
-    ],
-    [
-     "SOLIDARIEDADE",
-     2,
-     1
-    ],
-    [
-     "PRD",
-     1,
-     1
-    ],
-    [
-     "MISSÃO",
-     0,
-     1
-    ],
-    [
-     "DC",
-     1,
-     0
-    ]
-   ],
+   "aprovada": true,
+   "noticias": 16,
+   "atencao": 0.684,
+   "disputa": 0.171,
+   "indice": 53,
+   "data": "2026-09-02",
+   "nome": "Pacheco TCU",
+   "partidos": [],
    "nomes": {
     "direita": [
      [
       "Nikolas Ferreira",
       "PL-MG",
-      "Sim"
+      NaN
      ],
      [
       "André Fernandes",
-      "",
-      "não votou"
+      "PL-CE",
+      NaN
      ],
      [
       "Julia Zanatta",
       "PL-SC",
-      "Sim"
+      NaN
      ],
      [
       "Kim Kataguiri",
       "MISSÃO-SP",
-      "Não"
+      NaN
      ]
     ],
     "esquerda": [
      [
       "Erika Hilton",
       "PSOL-SP",
-      "Não"
+      NaN
      ],
      [
       "Sâmia Bomfim",
       "PSOL-SP",
-      "Não"
+      NaN
      ],
      [
       "Tabata Amaral",
       "PSB-SP",
-      "Não"
+      NaN
      ],
      [
       "Fernanda Melchionna",
       "PSOL-RS",
-      "Não"
+      NaN
      ]
     ]
    }
@@ -706,10 +419,10 @@
    "votacoes": 3,
    "dividido": false,
    "aprovada": true,
-   "noticias": null,
-   "atencao": null,
+   "noticias": 6,
+   "atencao": 0.47,
    "disputa": 0.382,
-   "indice": 11,
+   "indice": 44,
    "data": "2026-08-12",
    "nome": null,
    "partidos": [
@@ -877,10 +590,10 @@
    "votacoes": 1,
    "dividido": false,
    "aprovada": false,
-   "noticias": null,
-   "atencao": null,
+   "noticias": 5,
+   "atencao": 0.432,
    "disputa": 0.36,
-   "indice": 11,
+   "indice": 41,
    "data": "2026-07-14",
    "nome": null,
    "partidos": [
@@ -1043,182 +756,6 @@
    }
   },
   {
-   "id": "2580259",
-   "titulo": "PLP 230/2025",
-   "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
-   "placar": [
-    333,
-    91
-   ],
-   "votacoes": 1,
-   "dividido": false,
-   "aprovada": true,
-   "noticias": null,
-   "atencao": null,
-   "disputa": 0.255,
-   "indice": 8,
-   "data": "2026-08-12",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     68,
-     12
-    ],
-    [
-     "PT",
-     12,
-     41
-    ],
-    [
-     "UNIÃO",
-     46,
-     1
-    ],
-    [
-     "PSD",
-     35,
-     4
-    ],
-    [
-     "PP",
-     34,
-     3
-    ],
-    [
-     "REPUBLICANOS",
-     35,
-     1
-    ],
-    [
-     "MDB",
-     27,
-     2
-    ],
-    [
-     "PODE",
-     18,
-     0
-    ],
-    [
-     "PSDB",
-     16,
-     0
-    ],
-    [
-     "PSOL",
-     0,
-     13
-    ],
-    [
-     "PSB",
-     11,
-     1
-    ],
-    [
-     "PCdoB",
-     11,
-     0
-    ],
-    [
-     "PDT",
-     7,
-     1
-    ],
-    [
-     "PV",
-     1,
-     4
-    ],
-    [
-     "NOVO",
-     0,
-     4
-    ],
-    [
-     "SOLIDARIEDADE",
-     4,
-     0
-    ],
-    [
-     "PRD",
-     3,
-     0
-    ],
-    [
-     "AVANTE",
-     3,
-     0
-    ],
-    [
-     "REDE",
-     0,
-     3
-    ],
-    [
-     "MISSÃO",
-     0,
-     1
-    ],
-    [
-     "CIDADANIA",
-     1,
-     0
-    ],
-    [
-     "DC",
-     1,
-     0
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      "Não"
-     ],
-     [
-      "André Fernandes",
-      "",
-      "não votou"
-     ],
-     [
-      "Julia Zanatta",
-      "PL-SC",
-      "Sim"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Não"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Não"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Não"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Não"
-     ]
-    ]
-   }
-  },
-  {
    "id": "2611313",
    "titulo": "PLP 74/2026",
    "ementa": "Dispõe sobre regras relativas a benefícios tributários e despesas obrigatórias no exercício de 2026.",
@@ -1229,10 +766,10 @@
    "votacoes": 1,
    "dividido": false,
    "aprovada": true,
-   "noticias": null,
-   "atencao": null,
+   "noticias": 6,
+   "atencao": 0.47,
    "disputa": 0.157,
-   "indice": 5,
+   "indice": 38,
    "data": "2026-09-03",
    "nome": null,
    "partidos": [
@@ -1395,71 +932,6 @@
    }
   },
   {
-   "id": "2645346",
-   "titulo": "PDL 995/2026",
-   "ementa": "Escolhe o Senhor Rodrigo Otávio Soares Pacheco para o cargo de Ministro do Tribunal de Contas da União, nos termos do inciso II do § 2º do art. 73 da Constituição Federal, do inciso II do art. 105 da Lei nº 8.443, de 16 de julho de 1992, e do art. 2º do Decreto Legislativo nº 6, de 1993.",
-   "placar": [
-    404,
-    61
-   ],
-   "votacoes": 1,
-   "dividido": false,
-   "aprovada": true,
-   "noticias": null,
-   "atencao": null,
-   "disputa": 0.171,
-   "indice": 5,
-   "data": "2026-09-02",
-   "nome": "Pacheco TCU",
-   "partidos": [],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      NaN
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      NaN
-     ],
-     [
-      "Julia Zanatta",
-      "PL-SC",
-      NaN
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      NaN
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      NaN
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      NaN
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      NaN
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      NaN
-     ]
-    ]
-   }
-  },
-  {
    "id": "2635476",
    "titulo": "PLP 186/2026",
    "ementa": "Altera a Lei Complementar nº 123, de 14 de dezembro de 2006, para dispor sobre o limite de receita bruta anual e o número de empregados do Microempreendedor Individual.",
@@ -1470,10 +942,10 @@
    "votacoes": 2,
    "dividido": false,
    "aprovada": true,
-   "noticias": null,
-   "atencao": null,
+   "noticias": 6,
+   "atencao": 0.47,
    "disputa": 0.089,
-   "indice": 3,
+   "indice": 36,
    "data": "2026-10-14",
    "nome": null,
    "partidos": [
@@ -1631,6 +1103,524 @@
       "Fernanda Melchionna",
       "PSOL-RS",
       "Sim"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2332174",
+   "titulo": "PL 1969/2022",
+   "ementa": "Reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari.",
+   "placar": [
+    292,
+    147
+   ],
+   "votacoes": 1,
+   "dividido": true,
+   "aprovada": true,
+   "noticias": 1,
+   "atencao": 0.167,
+   "disputa": 0.675,
+   "indice": 32,
+   "data": "2026-11-24",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     5,
+     80
+    ],
+    [
+     "PT",
+     63,
+     0
+    ],
+    [
+     "UNIÃO",
+     27,
+     15
+    ],
+    [
+     "PSD",
+     33,
+     5
+    ],
+    [
+     "PP",
+     27,
+     9
+    ],
+    [
+     "REPUBLICANOS",
+     29,
+     6
+    ],
+    [
+     "MDB",
+     11,
+     17
+    ],
+    [
+     "PODE",
+     20,
+     4
+    ],
+    [
+     "PSB",
+     15,
+     1
+    ],
+    [
+     "PSDB",
+     14,
+     1
+    ],
+    [
+     "PSOL",
+     13,
+     0
+    ],
+    [
+     "PCdoB",
+     10,
+     0
+    ],
+    [
+     "PDT",
+     7,
+     0
+    ],
+    [
+     "PV",
+     6,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     5
+    ],
+    [
+     "AVANTE",
+     4,
+     0
+    ],
+    [
+     "SOLIDARIEDADE",
+     3,
+     1
+    ],
+    [
+     "PRD",
+     2,
+     1
+    ],
+    [
+     "REDE",
+     3,
+     0
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ],
+    [
+     "CIDADANIA",
+     0,
+     1
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "",
+      "não votou"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Não"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Não"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2236186",
+   "titulo": "PLP 281/2019",
+   "ementa": "Dispõe sobre os regimes de resolução das instituições autorizadas a funcionar pelo Banco Central do Brasil, pela Superintendência de Seguros Privados e pela Comissão de Valores Mobiliários.",
+   "placar": [
+    252,
+    176
+   ],
+   "votacoes": 1,
+   "dividido": false,
+   "aprovada": false,
+   "noticias": 2,
+   "atencao": 0.265,
+   "disputa": 0.451,
+   "indice": 32,
+   "data": "2026-10-14",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     77,
+     3
+    ],
+    [
+     "PT",
+     0,
+     61
+    ],
+    [
+     "PSD",
+     31,
+     9
+    ],
+    [
+     "UNIÃO",
+     9,
+     30
+    ],
+    [
+     "REPUBLICANOS",
+     33,
+     3
+    ],
+    [
+     "PP",
+     30,
+     4
+    ],
+    [
+     "MDB",
+     27,
+     5
+    ],
+    [
+     "PODE",
+     16,
+     6
+    ],
+    [
+     "PSDB",
+     15,
+     0
+    ],
+    [
+     "PSB",
+     1,
+     13
+    ],
+    [
+     "PSOL",
+     0,
+     12
+    ],
+    [
+     "PCdoB",
+     0,
+     10
+    ],
+    [
+     "PDT",
+     1,
+     7
+    ],
+    [
+     "PV",
+     0,
+     6
+    ],
+    [
+     "AVANTE",
+     4,
+     1
+    ],
+    [
+     "NOVO",
+     4,
+     0
+    ],
+    [
+     "REDE",
+     0,
+     3
+    ],
+    [
+     "SOLIDARIEDADE",
+     2,
+     1
+    ],
+    [
+     "PRD",
+     1,
+     1
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ],
+    [
+     "DC",
+     1,
+     0
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Sim"
+     ],
+     [
+      "André Fernandes",
+      "",
+      "não votou"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Sim"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Não"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Não"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Não"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Não"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2580259",
+   "titulo": "PLP 230/2025",
+   "ementa": "Altera a Lei Complementar nº 101, de 4 de maio de 2000, para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações, e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.",
+   "placar": [
+    333,
+    91
+   ],
+   "votacoes": 1,
+   "dividido": false,
+   "aprovada": true,
+   "noticias": 3,
+   "atencao": 0.335,
+   "disputa": 0.255,
+   "indice": 31,
+   "data": "2026-08-12",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     68,
+     12
+    ],
+    [
+     "PT",
+     12,
+     41
+    ],
+    [
+     "UNIÃO",
+     46,
+     1
+    ],
+    [
+     "PSD",
+     35,
+     4
+    ],
+    [
+     "PP",
+     34,
+     3
+    ],
+    [
+     "REPUBLICANOS",
+     35,
+     1
+    ],
+    [
+     "MDB",
+     27,
+     2
+    ],
+    [
+     "PODE",
+     18,
+     0
+    ],
+    [
+     "PSDB",
+     16,
+     0
+    ],
+    [
+     "PSOL",
+     0,
+     13
+    ],
+    [
+     "PSB",
+     11,
+     1
+    ],
+    [
+     "PCdoB",
+     11,
+     0
+    ],
+    [
+     "PDT",
+     7,
+     1
+    ],
+    [
+     "PV",
+     1,
+     4
+    ],
+    [
+     "NOVO",
+     0,
+     4
+    ],
+    [
+     "SOLIDARIEDADE",
+     4,
+     0
+    ],
+    [
+     "PRD",
+     3,
+     0
+    ],
+    [
+     "AVANTE",
+     3,
+     0
+    ],
+    [
+     "REDE",
+     0,
+     3
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ],
+    [
+     "CIDADANIA",
+     1,
+     0
+    ],
+    [
+     "DC",
+     1,
+     0
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Não"
+     ],
+     [
+      "André Fernandes",
+      "",
+      "não votou"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Sim"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Não"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Não"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Não"
      ]
     ]
    }
