@@ -3101,6 +3101,13 @@
    "sexo": "M",
    "uf": "SP"
   },
+  "233218": {
+   "email": "dep.nelinhofreitas@camara.leg.br",
+   "nome": "Nelinho Freitas",
+   "partido": "MDB",
+   "sexo": "M",
+   "uf": "CE"
+  },
   "233592": {
    "email": "dep.paulolemos@camara.leg.br",
    "nome": "Paulo Lemos",
@@ -3423,13 +3430,6 @@
    "sexo": "M",
    "uf": "PE"
   },
-  "74454": {
-   "email": "dep.euniciooliveira@camara.leg.br",
-   "nome": "Eunício Oliveira",
-   "partido": "MDB",
-   "sexo": "M",
-   "uf": "CE"
-  },
   "74467": {
    "email": "dep.damiaofeliciano@camara.leg.br",
    "nome": "Damião Feliciano",
@@ -3593,5 +3593,5 @@
   }
  },
  "fonte": "Câmara dos Deputados, dados abertos",
- "gerado": "2026-12-03 09:03"
+ "gerado": "2026-12-04 15:23"
 }
