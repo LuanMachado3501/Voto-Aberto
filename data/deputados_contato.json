@@ -3115,6 +3115,13 @@
    "sexo": "M",
    "uf": "RO"
   },
+  "238160": {
+   "email": "dep.moacenyfelix@camara.leg.br",
+   "nome": "Moaceny Félix",
+   "partido": "MDB",
+   "sexo": "M",
+   "uf": "CE"
+  },
   "62881": {
    "email": "dep.daniloforte@camara.leg.br",
    "nome": "Danilo Forte",
@@ -3586,5 +3593,5 @@
   }
  },
  "fonte": "Câmara dos Deputados, dados abertos",
- "gerado": "2026-12-09 21:22"
+ "gerado": "2026-12-10 23:54"
 }
