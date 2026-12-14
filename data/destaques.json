@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07",
+ "gerado": "2026-12-14",
  "pesos": {
   "atencao": 0.7,
   "disputa": 0.3
@@ -17,7 +17,7 @@
    "votacoes": 9,
    "dividido": true,
    "aprovada": true,
-   "noticias": 32,
+   "noticias": 39,
    "atencao": 1.0,
    "disputa": 0.766,
    "indice": 93,
@@ -173,6 +173,348 @@
    }
   },
   {
+   "id": "2662639",
+   "titulo": "PL 6155/2026",
+   "ementa": "Institui a Contribuição de Intervenção no Domínio Econômico devida por agentes econômicos de grande porte da economia digital que realizam serviços digitais de exploração da atenção digital, intermediação digital de bens, serviços ou conteúdos ou exploração econômica de dados (CIDE-Digital), com fundamento no art. 149, caput e § 5º, da Constituição Federal, dispõe sobre o tratamento das diferenças temporárias oriundas de perdas relativas aos créditos inadimplidos, a que se refere o art. 6º da Lei nº 14.467, de 16 de novembro de 2022; e altera a legislação tributária.",
+   "placar": [
+    361,
+    122
+   ],
+   "votacoes": 2,
+   "dividido": true,
+   "aprovada": true,
+   "noticias": 37,
+   "atencao": 0.986,
+   "disputa": 0.633,
+   "indice": 88,
+   "data": "2026-12-09",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     19,
+     71
+    ],
+    [
+     "PT",
+     64,
+     0
+    ],
+    [
+     "UNIÃO",
+     45,
+     4
+    ],
+    [
+     "PP",
+     34,
+     11
+    ],
+    [
+     "PSD",
+     31,
+     12
+    ],
+    [
+     "REPUBLICANOS",
+     35,
+     5
+    ],
+    [
+     "MDB",
+     29,
+     4
+    ],
+    [
+     "PODE",
+     23,
+     4
+    ],
+    [
+     "PSB",
+     16,
+     0
+    ],
+    [
+     "PSDB",
+     13,
+     3
+    ],
+    [
+     "PSOL",
+     12,
+     0
+    ],
+    [
+     "PCdoB",
+     11,
+     0
+    ],
+    [
+     "PDT",
+     9,
+     0
+    ],
+    [
+     "PV",
+     6,
+     0
+    ],
+    [
+     "AVANTE",
+     5,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     5
+    ],
+    [
+     "SOLIDARIEDADE",
+     3,
+     1
+    ],
+    [
+     "REDE",
+     3,
+     0
+    ],
+    [
+     "CIDADANIA",
+     1,
+     1
+    ],
+    [
+     "PRD",
+     2,
+     0
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Não"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Não"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Não"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2119881",
+   "titulo": "PEC 287/2016",
+   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+   "placar": [
+    367,
+    120
+   ],
+   "votacoes": 12,
+   "dividido": true,
+   "aprovada": false,
+   "noticias": 13,
+   "atencao": 0.715,
+   "disputa": 0.746,
+   "indice": 72,
+   "data": "2026-12-11",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     9,
+     80
+    ],
+    [
+     "PT",
+     63,
+     0
+    ],
+    [
+     "UNIÃO",
+     50,
+     0
+    ],
+    [
+     "PP",
+     40,
+     7
+    ],
+    [
+     "PSD",
+     39,
+     6
+    ],
+    [
+     "REPUBLICANOS",
+     32,
+     6
+    ],
+    [
+     "MDB",
+     29,
+     4
+    ],
+    [
+     "PODE",
+     21,
+     7
+    ],
+    [
+     "PSDB",
+     15,
+     2
+    ],
+    [
+     "PSB",
+     16,
+     0
+    ],
+    [
+     "PSOL",
+     13,
+     0
+    ],
+    [
+     "PCdoB",
+     11,
+     0
+    ],
+    [
+     "PDT",
+     8,
+     1
+    ],
+    [
+     "PV",
+     6,
+     0
+    ],
+    [
+     "AVANTE",
+     5,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     5
+    ],
+    [
+     "SOLIDARIEDADE",
+     4,
+     0
+    ],
+    [
+     "REDE",
+     3,
+     0
+    ],
+    [
+     "CIDADANIA",
+     2,
+     0
+    ],
+    [
+     "PRD",
+     1,
+     1
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Não"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Não"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Não"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
    "id": "2562481",
    "titulo": "PL 4675/2025",
    "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
@@ -183,10 +525,10 @@
    "votacoes": 3,
    "dividido": true,
    "aprovada": true,
-   "noticias": 19,
-   "atencao": 0.857,
+   "noticias": 8,
+   "atencao": 0.596,
    "disputa": 0.76,
-   "indice": 83,
+   "indice": 65,
    "data": "2026-12-03",
    "nome": null,
    "partidos": [
@@ -344,6 +686,177 @@
    }
   },
   {
+   "id": "2394518",
+   "titulo": "PL 4887/2023",
+   "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
+   "placar": [
+    320,
+    102
+   ],
+   "votacoes": 1,
+   "dividido": true,
+   "aprovada": true,
+   "noticias": 7,
+   "atencao": 0.564,
+   "disputa": 0.582,
+   "indice": 57,
+   "data": "2026-11-25",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     5,
+     75
+    ],
+    [
+     "PT",
+     61,
+     0
+    ],
+    [
+     "UNIÃO",
+     37,
+     6
+    ],
+    [
+     "PP",
+     31,
+     8
+    ],
+    [
+     "PSD",
+     39,
+     0
+    ],
+    [
+     "REPUBLICANOS",
+     32,
+     1
+    ],
+    [
+     "PODE",
+     20,
+     4
+    ],
+    [
+     "MDB",
+     17,
+     4
+    ],
+    [
+     "PSB",
+     15,
+     0
+    ],
+    [
+     "PSDB",
+     15,
+     0
+    ],
+    [
+     "PSOL",
+     13,
+     0
+    ],
+    [
+     "PCdoB",
+     8,
+     0
+    ],
+    [
+     "PDT",
+     6,
+     0
+    ],
+    [
+     "PV",
+     6,
+     0
+    ],
+    [
+     "AVANTE",
+     5,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     4
+    ],
+    [
+     "SOLIDARIEDADE",
+     4,
+     0
+    ],
+    [
+     "PRD",
+     2,
+     0
+    ],
+    [
+     "REDE",
+     2,
+     0
+    ],
+    [
+     "MISSÃO",
+     1,
+     0
+    ],
+    [
+     "CIDADANIA",
+     1,
+     0
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Não"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Não"
+     ],
+     [
+      "Julia Zanatta",
+      "",
+      "não votou"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Sim"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
    "id": "2458742",
    "titulo": "PEC 34/2024",
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
@@ -354,10 +867,10 @@
    "votacoes": 2,
    "dividido": false,
    "aprovada": true,
-   "noticias": 29,
-   "atencao": 0.973,
+   "noticias": 14,
+   "atencao": 0.734,
    "disputa": 0.08,
-   "indice": 71,
+   "indice": 54,
    "data": "2026-12-04",
    "nome": null,
    "partidos": [
@@ -525,10 +1038,10 @@
    "votacoes": 2,
    "dividido": true,
    "aprovada": true,
-   "noticias": 11,
-   "atencao": 0.711,
+   "noticias": 4,
+   "atencao": 0.436,
    "disputa": 0.474,
-   "indice": 64,
+   "indice": 45,
    "data": "2026-12-02",
    "nome": null,
    "partidos": [
@@ -686,177 +1199,6 @@
    }
   },
   {
-   "id": "2394518",
-   "titulo": "PL 4887/2023",
-   "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
-   "placar": [
-    320,
-    102
-   ],
-   "votacoes": 1,
-   "dividido": true,
-   "aprovada": true,
-   "noticias": 7,
-   "atencao": 0.595,
-   "disputa": 0.582,
-   "indice": 59,
-   "data": "2026-11-25",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     5,
-     75
-    ],
-    [
-     "PT",
-     61,
-     0
-    ],
-    [
-     "UNIÃO",
-     37,
-     6
-    ],
-    [
-     "PP",
-     31,
-     8
-    ],
-    [
-     "PSD",
-     39,
-     0
-    ],
-    [
-     "REPUBLICANOS",
-     32,
-     1
-    ],
-    [
-     "PODE",
-     20,
-     4
-    ],
-    [
-     "MDB",
-     17,
-     4
-    ],
-    [
-     "PSB",
-     15,
-     0
-    ],
-    [
-     "PSDB",
-     15,
-     0
-    ],
-    [
-     "PSOL",
-     13,
-     0
-    ],
-    [
-     "PCdoB",
-     8,
-     0
-    ],
-    [
-     "PDT",
-     6,
-     0
-    ],
-    [
-     "PV",
-     6,
-     0
-    ],
-    [
-     "AVANTE",
-     5,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     4
-    ],
-    [
-     "SOLIDARIEDADE",
-     4,
-     0
-    ],
-    [
-     "PRD",
-     2,
-     0
-    ],
-    [
-     "REDE",
-     2,
-     0
-    ],
-    [
-     "MISSÃO",
-     1,
-     0
-    ],
-    [
-     "CIDADANIA",
-     1,
-     0
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      "Não"
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      "Não"
-     ],
-     [
-      "Julia Zanatta",
-      "",
-      "não votou"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Sim"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Sim"
-     ]
-    ]
-   }
-  },
-  {
    "id": "2332174",
    "titulo": "PL 1969/2022",
    "ementa": "Reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari.",
@@ -867,10 +1209,10 @@
    "votacoes": 1,
    "dividido": true,
    "aprovada": true,
-   "noticias": 2,
-   "atencao": 0.314,
+   "noticias": 1,
+   "atencao": 0.188,
    "disputa": 0.675,
-   "indice": 42,
+   "indice": 33,
    "data": "2026-11-24",
    "nome": null,
    "partidos": [
@@ -1028,6 +1370,172 @@
    }
   },
   {
+   "id": "2310535",
+   "titulo": "PL 4309/2021",
+   "ementa": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.",
+   "placar": [
+    397,
+    28
+   ],
+   "votacoes": 1,
+   "dividido": false,
+   "aprovada": true,
+   "noticias": 3,
+   "atencao": 0.376,
+   "disputa": 0.106,
+   "indice": 30,
+   "data": "2026-12-02",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     65,
+     17
+    ],
+    [
+     "PT",
+     56,
+     0
+    ],
+    [
+     "UNIÃO",
+     40,
+     1
+    ],
+    [
+     "PSD",
+     40,
+     0
+    ],
+    [
+     "PP",
+     37,
+     0
+    ],
+    [
+     "REPUBLICANOS",
+     33,
+     0
+    ],
+    [
+     "MDB",
+     28,
+     2
+    ],
+    [
+     "PODE",
+     25,
+     2
+    ],
+    [
+     "PSDB",
+     14,
+     0
+    ],
+    [
+     "PSB",
+     14,
+     0
+    ],
+    [
+     "PSOL",
+     12,
+     0
+    ],
+    [
+     "PCdoB",
+     9,
+     0
+    ],
+    [
+     "PDT",
+     8,
+     0
+    ],
+    [
+     "PV",
+     5,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     5
+    ],
+    [
+     "AVANTE",
+     4,
+     0
+    ],
+    [
+     "SOLIDARIEDADE",
+     3,
+     0
+    ],
+    [
+     "PRD",
+     2,
+     0
+    ],
+    [
+     "REDE",
+     2,
+     0
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Sim"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Sim"
+     ],
+     [
+      "Julia Zanatta",
+      "",
+      "não votou"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
    "id": "796251",
    "titulo": "PL 8132/2014",
    "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.",
@@ -1039,7 +1547,7 @@
    "dividido": false,
    "aprovada": true,
    "noticias": 1,
-   "atencao": 0.198,
+   "atencao": 0.188,
    "disputa": 0.347,
    "indice": 24,
    "data": "2026-12-02",
@@ -1184,343 +1692,6 @@
       "Sâmia Bomfim",
       "PSOL-SP",
       "Não"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Sim"
-     ]
-    ]
-   }
-  },
-  {
-   "id": "2636164",
-   "titulo": "PL 3402/2026",
-   "ementa": "Altera a Lei nº 13.483, de 21 de setembro de 2017",
-   "placar": [
-    295,
-    114
-   ],
-   "votacoes": 1,
-   "dividido": false,
-   "aprovada": true,
-   "noticias": 0,
-   "atencao": 0.0,
-   "disputa": 0.319,
-   "indice": 10,
-   "data": "2026-12-02",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     1,
-     81
-    ],
-    [
-     "PT",
-     50,
-     0
-    ],
-    [
-     "UNIÃO",
-     41,
-     2
-    ],
-    [
-     "PP",
-     28,
-     8
-    ],
-    [
-     "PSD",
-     31,
-     4
-    ],
-    [
-     "REPUBLICANOS",
-     30,
-     4
-    ],
-    [
-     "MDB",
-     20,
-     4
-    ],
-    [
-     "PODE",
-     19,
-     5
-    ],
-    [
-     "PSDB",
-     15,
-     2
-    ],
-    [
-     "PSB",
-     15,
-     0
-    ],
-    [
-     "PSOL",
-     11,
-     0
-    ],
-    [
-     "PCdoB",
-     9,
-     0
-    ],
-    [
-     "PDT",
-     8,
-     0
-    ],
-    [
-     "PV",
-     5,
-     0
-    ],
-    [
-     "AVANTE",
-     5,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     4
-    ],
-    [
-     "CIDADANIA",
-     2,
-     0
-    ],
-    [
-     "REDE",
-     2,
-     0
-    ],
-    [
-     "MISSÃO",
-     1,
-     0
-    ],
-    [
-     "PRD",
-     1,
-     0
-    ],
-    [
-     "SOLIDARIEDADE",
-     1,
-     0
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      "Não"
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      "Não"
-     ],
-     [
-      "Julia Zanatta",
-      "PL-SC",
-      "Não"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Sim"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "",
-      "não votou"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Sim"
-     ]
-    ]
-   }
-  },
-  {
-   "id": "2310535",
-   "titulo": "PL 4309/2021",
-   "ementa": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.",
-   "placar": [
-    397,
-    28
-   ],
-   "votacoes": 1,
-   "dividido": false,
-   "aprovada": true,
-   "noticias": 0,
-   "atencao": 0.0,
-   "disputa": 0.106,
-   "indice": 3,
-   "data": "2026-12-02",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     65,
-     17
-    ],
-    [
-     "PT",
-     56,
-     0
-    ],
-    [
-     "UNIÃO",
-     40,
-     1
-    ],
-    [
-     "PSD",
-     40,
-     0
-    ],
-    [
-     "PP",
-     37,
-     0
-    ],
-    [
-     "REPUBLICANOS",
-     33,
-     0
-    ],
-    [
-     "MDB",
-     28,
-     2
-    ],
-    [
-     "PODE",
-     25,
-     2
-    ],
-    [
-     "PSDB",
-     14,
-     0
-    ],
-    [
-     "PSB",
-     14,
-     0
-    ],
-    [
-     "PSOL",
-     12,
-     0
-    ],
-    [
-     "PCdoB",
-     9,
-     0
-    ],
-    [
-     "PDT",
-     8,
-     0
-    ],
-    [
-     "PV",
-     5,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     5
-    ],
-    [
-     "AVANTE",
-     4,
-     0
-    ],
-    [
-     "SOLIDARIEDADE",
-     3,
-     0
-    ],
-    [
-     "PRD",
-     2,
-     0
-    ],
-    [
-     "REDE",
-     2,
-     0
-    ],
-    [
-     "MISSÃO",
-     0,
-     1
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      "Sim"
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      "Sim"
-     ],
-     [
-      "Julia Zanatta",
-      "",
-      "não votou"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Não"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Sim"
      ],
      [
       "Tabata Amaral",
