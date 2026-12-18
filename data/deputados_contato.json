@@ -2159,7 +2159,7 @@
   "220573": {
    "email": "dep.dorinaldomalafaia@camara.leg.br",
    "nome": "Dorinaldo Malafaia",
-   "partido": "PDT",
+   "partido": "PT",
    "sexo": "M",
    "uf": "AP"
   },
@@ -2943,7 +2943,7 @@
   "220703": {
    "email": "dep.netocarletto@camara.leg.br",
    "nome": "Neto Carletto",
-   "partido": "AVANTE",
+   "partido": "PODE",
    "sexo": "M",
    "uf": "BA"
   },
@@ -3593,5 +3593,5 @@
   }
  },
  "fonte": "Câmara dos Deputados, dados abertos",
- "gerado": "2026-12-17 13:04"
+ "gerado": "2026-12-18 12:57"
 }
