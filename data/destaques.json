@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14",
+ "gerado": "2026-12-21",
  "pesos": {
   "atencao": 0.7,
   "disputa": 0.3
@@ -17,7 +17,7 @@
    "votacoes": 9,
    "dividido": true,
    "aprovada": true,
-   "noticias": 39,
+   "noticias": 40,
    "atencao": 1.0,
    "disputa": 0.766,
    "indice": 93,
@@ -183,10 +183,10 @@
    "votacoes": 2,
    "dividido": true,
    "aprovada": true,
-   "noticias": 37,
-   "atencao": 0.986,
+   "noticias": 35,
+   "atencao": 0.965,
    "disputa": 0.633,
-   "indice": 88,
+   "indice": 87,
    "data": "2026-12-09",
    "nome": null,
    "partidos": [
@@ -344,27 +344,27 @@
    }
   },
   {
-   "id": "2119881",
-   "titulo": "PEC 287/2016",
-   "ementa": "Altera os arts. 37, 40, 109, 149, 167, 195, 201 e 203 da Constituição, para dispor sobre a seguridade social, estabelece regras de transição e dá outras providências",
+   "id": "2660024",
+   "titulo": "PLP 321/2026",
+   "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
    "placar": [
-    367,
-    120
+    361,
+    105
    ],
-   "votacoes": 12,
+   "votacoes": 2,
    "dividido": true,
-   "aprovada": false,
-   "noticias": 13,
-   "atencao": 0.715,
-   "disputa": 0.746,
-   "indice": 72,
-   "data": "2026-12-11",
+   "aprovada": true,
+   "noticias": 24,
+   "atencao": 0.867,
+   "disputa": 0.605,
+   "indice": 79,
+   "data": "2026-12-15",
    "nome": null,
    "partidos": [
     [
      "PL",
-     9,
-     80
+     7,
+     78
     ],
     [
      "PT",
@@ -372,39 +372,39 @@
      0
     ],
     [
-     "UNIÃO",
-     50,
+     "PSD",
+     44,
      0
     ],
     [
-     "PP",
-     40,
-     7
+     "UNIÃO",
+     41,
+     2
     ],
     [
-     "PSD",
-     39,
-     6
+     "PP",
+     30,
+     9
     ],
     [
      "REPUBLICANOS",
-     32,
-     6
+     35,
+     2
     ],
     [
      "MDB",
-     29,
+     31,
      4
     ],
     [
      "PODE",
-     21,
-     7
+     24,
+     4
     ],
     [
      "PSDB",
-     15,
-     2
+     16,
+     1
     ],
     [
      "PSB",
@@ -423,8 +423,8 @@
     ],
     [
      "PDT",
-     8,
-     1
+     9,
+     0
     ],
     [
      "PV",
@@ -442,13 +442,13 @@
      5
     ],
     [
-     "SOLIDARIEDADE",
-     4,
+     "REDE",
+     3,
      0
     ],
     [
-     "REDE",
-     3,
+     "PRD",
+     2,
      0
     ],
     [
@@ -457,14 +457,14 @@
      0
     ],
     [
-     "PRD",
-     1,
-     1
+     "SOLIDARIEDADE",
+     2,
+     0
     ],
     [
      "MISSÃO",
-     0,
-     1
+     1,
+     0
     ]
    ],
    "nomes": {
@@ -487,7 +487,7 @@
      [
       "Kim Kataguiri",
       "MISSÃO-SP",
-      "Não"
+      "Sim"
      ]
     ],
     "esquerda": [
@@ -515,6 +515,177 @@
    }
   },
   {
+   "id": "2617268",
+   "titulo": "PL 1893/2026",
+   "ementa": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.",
+   "placar": [
+    252,
+    167
+   ],
+   "votacoes": 1,
+   "dividido": true,
+   "aprovada": true,
+   "noticias": 12,
+   "atencao": 0.691,
+   "disputa": 0.739,
+   "indice": 71,
+   "data": "2026-12-15",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     57,
+     9
+    ],
+    [
+     "PT",
+     0,
+     60
+    ],
+    [
+     "UNIÃO",
+     39,
+     4
+    ],
+    [
+     "PSD",
+     24,
+     15
+    ],
+    [
+     "PP",
+     36,
+     2
+    ],
+    [
+     "REPUBLICANOS",
+     22,
+     12
+    ],
+    [
+     "MDB",
+     26,
+     5
+    ],
+    [
+     "PODE",
+     22,
+     3
+    ],
+    [
+     "PSDB",
+     17,
+     0
+    ],
+    [
+     "PSB",
+     0,
+     13
+    ],
+    [
+     "PSOL",
+     0,
+     12
+    ],
+    [
+     "PCdoB",
+     0,
+     11
+    ],
+    [
+     "PDT",
+     2,
+     5
+    ],
+    [
+     "PV",
+     0,
+     5
+    ],
+    [
+     "NOVO",
+     5,
+     0
+    ],
+    [
+     "AVANTE",
+     1,
+     3
+    ],
+    [
+     "REDE",
+     0,
+     3
+    ],
+    [
+     "PRD",
+     0,
+     2
+    ],
+    [
+     "SOLIDARIEDADE",
+     0,
+     2
+    ],
+    [
+     "MISSÃO",
+     1,
+     0
+    ],
+    [
+     "CIDADANIA",
+     0,
+     1
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Sim"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Sim"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Sim"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Sim"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Não"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Não"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Não"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Não"
+     ]
+    ]
+   }
+  },
+  {
    "id": "2562481",
    "titulo": "PL 4675/2025",
    "ementa": "Altera a Lei nº 12.529, de 30 de novembro de 2011, dispõe sobre os processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e de determinação de obrigações especiais a agentes econômicos de relevância sistêmica e cria a Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica",
@@ -525,10 +696,10 @@
    "votacoes": 3,
    "dividido": true,
    "aprovada": true,
-   "noticias": 8,
-   "atencao": 0.596,
+   "noticias": 12,
+   "atencao": 0.691,
    "disputa": 0.76,
-   "indice": 65,
+   "indice": 71,
    "data": "2026-12-03",
    "nome": null,
    "partidos": [
@@ -686,6 +857,177 @@
    }
   },
   {
+   "id": "2341099",
+   "titulo": "PLP 150/2022",
+   "ementa": "Institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, e altera a Lei nº 10.177, de 12 de janeiro de 2001, a Lei Complementar nº 124, de 3 de janeiro de 2007, a Lei Complementar nº 125, de 3 de janeiro de 2007, a Lei Complementar nº 129, de 8 de janeiro de 2009, e a Lei nº 12.187, de 29 de dezembro de 2009.",
+   "placar": [
+    396,
+    41
+   ],
+   "votacoes": 2,
+   "dividido": true,
+   "aprovada": true,
+   "noticias": 11,
+   "atencao": 0.669,
+   "disputa": 0.474,
+   "indice": 61,
+   "data": "2026-12-02",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     48,
+     28
+    ],
+    [
+     "PT",
+     61,
+     0
+    ],
+    [
+     "PSD",
+     44,
+     0
+    ],
+    [
+     "UNIÃO",
+     43,
+     0
+    ],
+    [
+     "PP",
+     38,
+     2
+    ],
+    [
+     "REPUBLICANOS",
+     34,
+     2
+    ],
+    [
+     "MDB",
+     30,
+     0
+    ],
+    [
+     "PODE",
+     24,
+     2
+    ],
+    [
+     "PSB",
+     15,
+     0
+    ],
+    [
+     "PSDB",
+     13,
+     2
+    ],
+    [
+     "PSOL",
+     12,
+     0
+    ],
+    [
+     "PCdoB",
+     10,
+     0
+    ],
+    [
+     "PDT",
+     8,
+     0
+    ],
+    [
+     "PV",
+     5,
+     0
+    ],
+    [
+     "SOLIDARIEDADE",
+     3,
+     1
+    ],
+    [
+     "AVANTE",
+     4,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     3
+    ],
+    [
+     "REDE",
+     2,
+     0
+    ],
+    [
+     "CIDADANIA",
+     1,
+     0
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ],
+    [
+     "PRD",
+     1,
+     0
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Não"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Sim"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Não"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
    "id": "2394518",
    "titulo": "PL 4887/2023",
    "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
@@ -697,7 +1039,7 @@
    "dividido": true,
    "aprovada": true,
    "noticias": 7,
-   "atencao": 0.564,
+   "atencao": 0.56,
    "disputa": 0.582,
    "indice": 57,
    "data": "2026-11-25",
@@ -857,6 +1199,177 @@
    }
   },
   {
+   "id": "2234260",
+   "titulo": "PL 6461/2019",
+   "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
+   "placar": [
+    252,
+    161
+   ],
+   "votacoes": 3,
+   "dividido": true,
+   "aprovada": false,
+   "noticias": 4,
+   "atencao": 0.433,
+   "disputa": 0.81,
+   "indice": 55,
+   "data": "2026-12-16",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     2,
+     75
+    ],
+    [
+     "PT",
+     57,
+     0
+    ],
+    [
+     "REPUBLICANOS",
+     5,
+     32
+    ],
+    [
+     "PP",
+     23,
+     13
+    ],
+    [
+     "UNIÃO",
+     23,
+     11
+    ],
+    [
+     "PSD",
+     26,
+     6
+    ],
+    [
+     "MDB",
+     23,
+     4
+    ],
+    [
+     "PODE",
+     15,
+     5
+    ],
+    [
+     "PSDB",
+     14,
+     3
+    ],
+    [
+     "PSB",
+     14,
+     0
+    ],
+    [
+     "PDT",
+     11,
+     0
+    ],
+    [
+     "PSOL",
+     10,
+     0
+    ],
+    [
+     "PCdoB",
+     10,
+     0
+    ],
+    [
+     "AVANTE",
+     5,
+     2
+    ],
+    [
+     "SOLIDARIEDADE",
+     4,
+     1
+    ],
+    [
+     "PV",
+     5,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     4
+    ],
+    [
+     "REDE",
+     4,
+     0
+    ],
+    [
+     "CIDADANIA",
+     1,
+     2
+    ],
+    [
+     "PRD",
+     0,
+     2
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Não"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Não"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Não"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
    "id": "2458742",
    "titulo": "PEC 34/2024",
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
@@ -867,10 +1380,10 @@
    "votacoes": 2,
    "dividido": false,
    "aprovada": true,
-   "noticias": 14,
-   "atencao": 0.734,
+   "noticias": 15,
+   "atencao": 0.747,
    "disputa": 0.08,
-   "indice": 54,
+   "indice": 55,
    "data": "2026-12-04",
    "nome": null,
    "partidos": [
@@ -1028,658 +1541,150 @@
    }
   },
   {
-   "id": "2341099",
-   "titulo": "PLP 150/2022",
-   "ementa": "Institui a Política Nacional de Bioeconomia, em articulação com a implementação de diretrizes e bases do planejamento do desenvolvimento nacional equilibrado, e altera a Lei nº 10.177, de 12 de janeiro de 2001, a Lei Complementar nº 124, de 3 de janeiro de 2007, a Lei Complementar nº 125, de 3 de janeiro de 2007, a Lei Complementar nº 129, de 8 de janeiro de 2009, e a Lei nº 12.187, de 29 de dezembro de 2009.",
+   "id": "749470",
+   "titulo": "PL 8085/2014",
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
    "placar": [
-    396,
-    41
-   ],
-   "votacoes": 2,
-   "dividido": true,
-   "aprovada": true,
-   "noticias": 4,
-   "atencao": 0.436,
-   "disputa": 0.474,
-   "indice": 45,
-   "data": "2026-12-02",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     48,
-     28
-    ],
-    [
-     "PT",
-     61,
-     0
-    ],
-    [
-     "PSD",
-     44,
-     0
-    ],
-    [
-     "UNIÃO",
-     43,
-     0
-    ],
-    [
-     "PP",
-     38,
-     2
-    ],
-    [
-     "REPUBLICANOS",
-     34,
-     2
-    ],
-    [
-     "MDB",
-     30,
-     0
-    ],
-    [
-     "PODE",
-     24,
-     2
-    ],
-    [
-     "PSB",
-     15,
-     0
-    ],
-    [
-     "PSDB",
-     13,
-     2
-    ],
-    [
-     "PSOL",
-     12,
-     0
-    ],
-    [
-     "PCdoB",
-     10,
-     0
-    ],
-    [
-     "PDT",
-     8,
-     0
-    ],
-    [
-     "PV",
-     5,
-     0
-    ],
-    [
-     "SOLIDARIEDADE",
-     3,
-     1
-    ],
-    [
-     "AVANTE",
-     4,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     3
-    ],
-    [
-     "REDE",
-     2,
-     0
-    ],
-    [
-     "CIDADANIA",
-     1,
-     0
-    ],
-    [
-     "MISSÃO",
-     0,
-     1
-    ],
-    [
-     "PRD",
-     1,
-     0
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      "Não"
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      "Sim"
-     ],
-     [
-      "Julia Zanatta",
-      "PL-SC",
-      "Não"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Não"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Sim"
-     ]
-    ]
-   }
-  },
-  {
-   "id": "2332174",
-   "titulo": "PL 1969/2022",
-   "ementa": "Reconhece a responsabilidade do Estado pelo desaparecimento forçado das 11 vítimas de Acari e estabelece Medidas de Reparação e Não-Repetição para vítimas e familiares da Chacina de Acari.",
-   "placar": [
-    292,
-    147
-   ],
-   "votacoes": 1,
-   "dividido": true,
-   "aprovada": true,
-   "noticias": 1,
-   "atencao": 0.188,
-   "disputa": 0.675,
-   "indice": 33,
-   "data": "2026-11-24",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     5,
-     80
-    ],
-    [
-     "PT",
-     63,
-     0
-    ],
-    [
-     "UNIÃO",
-     27,
-     15
-    ],
-    [
-     "PSD",
-     33,
-     5
-    ],
-    [
-     "PP",
-     27,
-     9
-    ],
-    [
-     "REPUBLICANOS",
-     29,
-     6
-    ],
-    [
-     "MDB",
-     11,
-     17
-    ],
-    [
-     "PODE",
-     20,
-     4
-    ],
-    [
-     "PSB",
-     15,
-     1
-    ],
-    [
-     "PSDB",
-     14,
-     1
-    ],
-    [
-     "PSOL",
-     13,
-     0
-    ],
-    [
-     "PCdoB",
-     10,
-     0
-    ],
-    [
-     "PDT",
-     7,
-     0
-    ],
-    [
-     "PV",
-     6,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     5
-    ],
-    [
-     "AVANTE",
-     4,
-     0
-    ],
-    [
-     "SOLIDARIEDADE",
-     3,
-     1
-    ],
-    [
-     "PRD",
-     2,
-     1
-    ],
-    [
-     "REDE",
-     3,
-     0
-    ],
-    [
-     "MISSÃO",
-     0,
-     1
-    ],
-    [
-     "CIDADANIA",
-     0,
-     1
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "",
-      "não votou"
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      "Não"
-     ],
-     [
-      "Julia Zanatta",
-      "PL-SC",
-      "Não"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Não"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Sim"
-     ]
-    ]
-   }
-  },
-  {
-   "id": "2310535",
-   "titulo": "PL 4309/2021",
-   "ementa": "Institui a Política Nacional de Arborização Urbana, cria o Sistema Nacional de Informações sobre Arborização Urbana, e dá outras providências.",
-   "placar": [
-    397,
-    28
+    221,
+    129
    ],
    "votacoes": 1,
    "dividido": false,
-   "aprovada": true,
-   "noticias": 3,
-   "atencao": 0.376,
-   "disputa": 0.106,
-   "indice": 30,
-   "data": "2026-12-02",
+   "aprovada": false,
+   "noticias": 6,
+   "atencao": 0.524,
+   "disputa": 0.409,
+   "indice": 49,
+   "data": "2026-12-17",
    "nome": null,
    "partidos": [
     [
      "PL",
-     65,
-     17
+     63,
+     2
     ],
     [
      "PT",
-     56,
-     0
+     2,
+     46
     ],
     [
      "UNIÃO",
-     40,
-     1
-    ],
-    [
-     "PSD",
-     40,
-     0
+     30,
+     7
     ],
     [
      "PP",
-     37,
-     0
+     29,
+     2
     ],
     [
      "REPUBLICANOS",
-     33,
-     0
-    ],
-    [
-     "MDB",
      28,
      2
     ],
     [
-     "PODE",
-     25,
-     2
+     "PSD",
+     11,
+     17
     ],
     [
-     "PSDB",
+     "MDB",
      14,
-     0
+     7
+    ],
+    [
+     "PODE",
+     15,
+     1
     ],
     [
      "PSB",
-     14,
-     0
-    ],
-    [
-     "PSOL",
-     12,
-     0
+     5,
+     8
     ],
     [
      "PCdoB",
-     9,
-     0
+     0,
+     11
+    ],
+    [
+     "PSOL",
+     0,
+     11
+    ],
+    [
+     "PSDB",
+     8,
+     2
     ],
     [
      "PDT",
-     8,
-     0
-    ],
-    [
-     "PV",
-     5,
-     0
+     4,
+     3
     ],
     [
      "NOVO",
-     0,
-     5
+     4,
+     1
     ],
     [
      "AVANTE",
-     4,
-     0
+     3,
+     2
     ],
     [
-     "SOLIDARIEDADE",
-     3,
-     0
+     "PV",
+     0,
+     4
     ],
     [
      "PRD",
-     2,
-     0
+     1,
+     1
     ],
     [
      "REDE",
+     0,
+     2
+    ],
+    [
+     "SOLIDARIEDADE",
      2,
      0
     ],
     [
      "MISSÃO",
-     0,
-     1
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      "Sim"
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      "Sim"
-     ],
-     [
-      "Julia Zanatta",
-      "",
-      "não votou"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Não"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Sim"
-     ]
-    ]
-   }
-  },
-  {
-   "id": "796251",
-   "titulo": "PL 8132/2014",
-   "ementa": "Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição quantitativa dos Tribunais Regionais Federais da 1ª, 2ª, 3ª, 4ª e 5ª Regiões; cria cargos de provimento efetivo e em comissão e funções comissionadas nos seus Quadros de Pessoal; e estabelece normas de funcionamento.",
-   "placar": [
-    268,
-    119
-   ],
-   "votacoes": 1,
-   "dividido": false,
-   "aprovada": true,
-   "noticias": 1,
-   "atencao": 0.188,
-   "disputa": 0.347,
-   "indice": 24,
-   "data": "2026-12-02",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     26,
-     56
-    ],
-    [
-     "PT",
-     46,
-     0
-    ],
-    [
-     "UNIÃO",
-     31,
-     8
-    ],
-    [
-     "PSD",
-     31,
-     6
-    ],
-    [
-     "PP",
-     25,
-     9
-    ],
-    [
-     "REPUBLICANOS",
-     23,
-     6
-    ],
-    [
-     "PODE",
-     18,
-     7
-    ],
-    [
-     "MDB",
-     11,
-     8
-    ],
-    [
-     "PSDB",
-     13,
-     2
-    ],
-    [
-     "PSOL",
-     5,
-     7
-    ],
-    [
-     "PSB",
-     11,
-     1
-    ],
-    [
-     "PDT",
-     8,
-     0
-    ],
-    [
-     "PCdoB",
-     8,
-     0
-    ],
-    [
-     "PV",
-     5,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     5
-    ],
-    [
-     "AVANTE",
-     3,
-     1
-    ],
-    [
-     "REDE",
-     2,
-     0
-    ],
-    [
-     "SOLIDARIEDADE",
-     2,
+     1,
      0
     ],
     [
      "CIDADANIA",
-     0,
-     1
-    ],
-    [
-     "MISSÃO",
-     0,
-     1
-    ],
-    [
-     "PRD",
-     0,
-     1
+     1,
+     0
     ]
    ],
    "nomes": {
     "direita": [
      [
       "Nikolas Ferreira",
-      "PL-MG",
-      "Não"
+      "",
+      "não votou"
      ],
      [
       "André Fernandes",
       "PL-CE",
-      "Não"
+      "Sim"
      ],
      [
       "Julia Zanatta",
       "PL-SC",
-      "Não"
+      "Sim"
      ],
      [
       "Kim Kataguiri",
       "MISSÃO-SP",
-      "Não"
+      "Sim"
      ]
     ],
     "esquerda": [
@@ -1696,12 +1701,12 @@
      [
       "Tabata Amaral",
       "PSB-SP",
-      "Sim"
+      "Não"
      ],
      [
       "Fernanda Melchionna",
       "PSOL-RS",
-      "Sim"
+      "Não"
      ]
     ]
    }
