@@ -1718,7 +1718,7 @@
   "204553": {
    "email": "dep.pastorsargentoisidorio@camara.leg.br",
    "nome": "Pastor Sargento Isidório",
-   "partido": "AVANTE",
+   "partido": "PODE",
    "sexo": "M",
    "uf": "BA"
   },
@@ -3045,13 +3045,6 @@
    "sexo": "M",
    "uf": "PR"
   },
-  "225846": {
-   "email": "dep.itamarpaim@camara.leg.br",
-   "nome": "Itamar Paim",
-   "partido": "PL",
-   "sexo": "M",
-   "uf": "PR"
-  },
   "226075": {
    "email": "dep.priscilacosta@camara.leg.br",
    "nome": "Priscila Costa",
@@ -3409,6 +3402,13 @@
    "sexo": "M",
    "uf": "MS"
   },
+  "74383": {
+   "email": "dep.giacobo@camara.leg.br",
+   "nome": "Giacobo",
+   "partido": "PSD",
+   "sexo": "M",
+   "uf": "PR"
+  },
   "74398": {
    "email": "dep.mariadorosario@camara.leg.br",
    "nome": "Maria do Rosário",
@@ -3593,5 +3593,5 @@
   }
  },
  "fonte": "Câmara dos Deputados, dados abertos",
- "gerado": "2026-12-23 13:52"
+ "gerado": "2026-12-24 13:51"
 }
