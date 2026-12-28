@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21",
+ "gerado": "2026-12-28",
  "pesos": {
   "atencao": 0.7,
   "disputa": 0.3
@@ -17,7 +17,7 @@
    "votacoes": 9,
    "dividido": true,
    "aprovada": true,
-   "noticias": 40,
+   "noticias": 44,
    "atencao": 1.0,
    "disputa": 0.766,
    "indice": 93,
@@ -183,10 +183,10 @@
    "votacoes": 2,
    "dividido": true,
    "aprovada": true,
-   "noticias": 35,
-   "atencao": 0.965,
+   "noticias": 33,
+   "atencao": 0.926,
    "disputa": 0.633,
-   "indice": 87,
+   "indice": 84,
    "data": "2026-12-09",
    "nome": null,
    "partidos": [
@@ -344,177 +344,6 @@
    }
   },
   {
-   "id": "2660024",
-   "titulo": "PLP 321/2026",
-   "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
-   "placar": [
-    361,
-    105
-   ],
-   "votacoes": 2,
-   "dividido": true,
-   "aprovada": true,
-   "noticias": 24,
-   "atencao": 0.867,
-   "disputa": 0.605,
-   "indice": 79,
-   "data": "2026-12-15",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     7,
-     78
-    ],
-    [
-     "PT",
-     63,
-     0
-    ],
-    [
-     "PSD",
-     44,
-     0
-    ],
-    [
-     "UNIÃO",
-     41,
-     2
-    ],
-    [
-     "PP",
-     30,
-     9
-    ],
-    [
-     "REPUBLICANOS",
-     35,
-     2
-    ],
-    [
-     "MDB",
-     31,
-     4
-    ],
-    [
-     "PODE",
-     24,
-     4
-    ],
-    [
-     "PSDB",
-     16,
-     1
-    ],
-    [
-     "PSB",
-     16,
-     0
-    ],
-    [
-     "PSOL",
-     13,
-     0
-    ],
-    [
-     "PCdoB",
-     11,
-     0
-    ],
-    [
-     "PDT",
-     9,
-     0
-    ],
-    [
-     "PV",
-     6,
-     0
-    ],
-    [
-     "AVANTE",
-     5,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     5
-    ],
-    [
-     "REDE",
-     3,
-     0
-    ],
-    [
-     "PRD",
-     2,
-     0
-    ],
-    [
-     "CIDADANIA",
-     2,
-     0
-    ],
-    [
-     "SOLIDARIEDADE",
-     2,
-     0
-    ],
-    [
-     "MISSÃO",
-     1,
-     0
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      "Não"
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      "Não"
-     ],
-     [
-      "Julia Zanatta",
-      "PL-SC",
-      "Não"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Sim"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Sim"
-     ]
-    ]
-   }
-  },
-  {
    "id": "2617268",
    "titulo": "PL 1893/2026",
    "ementa": "Dispõe sobre a negociação das relações de trabalho no setor público e a representação sindical dos servidores e empregados públicos, e altera a Lei nº 8.112, de 11 de dezembro de 1990.",
@@ -525,8 +354,8 @@
    "votacoes": 1,
    "dividido": true,
    "aprovada": true,
-   "noticias": 12,
-   "atencao": 0.691,
+   "noticias": 13,
+   "atencao": 0.693,
    "disputa": 0.739,
    "indice": 71,
    "data": "2026-12-15",
@@ -696,10 +525,10 @@
    "votacoes": 3,
    "dividido": true,
    "aprovada": true,
-   "noticias": 12,
-   "atencao": 0.691,
+   "noticias": 9,
+   "atencao": 0.605,
    "disputa": 0.76,
-   "indice": 71,
+   "indice": 65,
    "data": "2026-12-03",
    "nome": null,
    "partidos": [
@@ -868,9 +697,9 @@
    "dividido": true,
    "aprovada": true,
    "noticias": 11,
-   "atencao": 0.669,
+   "atencao": 0.653,
    "disputa": 0.474,
-   "indice": 61,
+   "indice": 60,
    "data": "2026-12-02",
    "nome": null,
    "partidos": [
@@ -1028,6 +857,177 @@
    }
   },
   {
+   "id": "2660024",
+   "titulo": "PLP 321/2026",
+   "ementa": "Altera a Lei Complementar n° 214, de 16 de janeiro de 2025, que institui o Imposto sobre Bens e Serviços (IBS), a Contribuição Social sobre Bens e Serviços (CBS) e o Imposto Seletivo (IS), cria o Comitê Gestor do IBS e altera a legislação tributária, para elevar o crédito presumido de IBS e CBS nas aquisições de resíduos sólidos de coletores incentivados e instituir diferimento do IBS e da CBS no fornecimento de resíduos sólidos e de serviços por eles realizados para contribuintes do regime regular.",
+   "placar": [
+    361,
+    105
+   ],
+   "votacoes": 2,
+   "dividido": true,
+   "aprovada": true,
+   "noticias": 8,
+   "atencao": 0.577,
+   "disputa": 0.605,
+   "indice": 59,
+   "data": "2026-12-15",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     7,
+     78
+    ],
+    [
+     "PT",
+     63,
+     0
+    ],
+    [
+     "PSD",
+     44,
+     0
+    ],
+    [
+     "UNIÃO",
+     41,
+     2
+    ],
+    [
+     "PP",
+     30,
+     9
+    ],
+    [
+     "REPUBLICANOS",
+     35,
+     2
+    ],
+    [
+     "MDB",
+     31,
+     4
+    ],
+    [
+     "PODE",
+     24,
+     4
+    ],
+    [
+     "PSDB",
+     16,
+     1
+    ],
+    [
+     "PSB",
+     16,
+     0
+    ],
+    [
+     "PSOL",
+     13,
+     0
+    ],
+    [
+     "PCdoB",
+     11,
+     0
+    ],
+    [
+     "PDT",
+     9,
+     0
+    ],
+    [
+     "PV",
+     6,
+     0
+    ],
+    [
+     "AVANTE",
+     5,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     5
+    ],
+    [
+     "REDE",
+     3,
+     0
+    ],
+    [
+     "PRD",
+     2,
+     0
+    ],
+    [
+     "CIDADANIA",
+     2,
+     0
+    ],
+    [
+     "SOLIDARIEDADE",
+     2,
+     0
+    ],
+    [
+     "MISSÃO",
+     1,
+     0
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Não"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Não"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Não"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Sim"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
    "id": "2394518",
    "titulo": "PL 4887/2023",
    "ementa": "Cria o Protocolo de Acolhimento  e Atendimento às vítimas de discriminação racial e condutas análogas nos estabelecimentos de ensino do país, altera as Leis nº 13.431, de 4 de abril de 2017, e nº 8.069, de 13 de julho de 1990, e dá outras providências.",
@@ -1038,10 +1038,10 @@
    "votacoes": 1,
    "dividido": true,
    "aprovada": true,
-   "noticias": 7,
-   "atencao": 0.56,
+   "noticias": 5,
+   "atencao": 0.471,
    "disputa": 0.582,
-   "indice": 57,
+   "indice": 50,
    "data": "2026-11-25",
    "nome": null,
    "partidos": [
@@ -1199,177 +1199,6 @@
    }
   },
   {
-   "id": "2234260",
-   "titulo": "PL 6461/2019",
-   "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
-   "placar": [
-    252,
-    161
-   ],
-   "votacoes": 3,
-   "dividido": true,
-   "aprovada": false,
-   "noticias": 4,
-   "atencao": 0.433,
-   "disputa": 0.81,
-   "indice": 55,
-   "data": "2026-12-16",
-   "nome": null,
-   "partidos": [
-    [
-     "PL",
-     2,
-     75
-    ],
-    [
-     "PT",
-     57,
-     0
-    ],
-    [
-     "REPUBLICANOS",
-     5,
-     32
-    ],
-    [
-     "PP",
-     23,
-     13
-    ],
-    [
-     "UNIÃO",
-     23,
-     11
-    ],
-    [
-     "PSD",
-     26,
-     6
-    ],
-    [
-     "MDB",
-     23,
-     4
-    ],
-    [
-     "PODE",
-     15,
-     5
-    ],
-    [
-     "PSDB",
-     14,
-     3
-    ],
-    [
-     "PSB",
-     14,
-     0
-    ],
-    [
-     "PDT",
-     11,
-     0
-    ],
-    [
-     "PSOL",
-     10,
-     0
-    ],
-    [
-     "PCdoB",
-     10,
-     0
-    ],
-    [
-     "AVANTE",
-     5,
-     2
-    ],
-    [
-     "SOLIDARIEDADE",
-     4,
-     1
-    ],
-    [
-     "PV",
-     5,
-     0
-    ],
-    [
-     "NOVO",
-     0,
-     4
-    ],
-    [
-     "REDE",
-     4,
-     0
-    ],
-    [
-     "CIDADANIA",
-     1,
-     2
-    ],
-    [
-     "PRD",
-     0,
-     2
-    ],
-    [
-     "MISSÃO",
-     0,
-     1
-    ]
-   ],
-   "nomes": {
-    "direita": [
-     [
-      "Nikolas Ferreira",
-      "PL-MG",
-      "Não"
-     ],
-     [
-      "André Fernandes",
-      "PL-CE",
-      "Não"
-     ],
-     [
-      "Julia Zanatta",
-      "PL-SC",
-      "Não"
-     ],
-     [
-      "Kim Kataguiri",
-      "MISSÃO-SP",
-      "Não"
-     ]
-    ],
-    "esquerda": [
-     [
-      "Erika Hilton",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Sâmia Bomfim",
-      "PSOL-SP",
-      "Sim"
-     ],
-     [
-      "Tabata Amaral",
-      "PSB-SP",
-      "Sim"
-     ],
-     [
-      "Fernanda Melchionna",
-      "PSOL-RS",
-      "Sim"
-     ]
-    ]
-   }
-  },
-  {
    "id": "2458742",
    "titulo": "PEC 34/2024",
    "ementa": "Inclui a primeira infância como beneficiária de direitos e garantias, no Texto Constitucional.",
@@ -1380,10 +1209,10 @@
    "votacoes": 2,
    "dividido": false,
    "aprovada": true,
-   "noticias": 15,
-   "atencao": 0.747,
+   "noticias": 11,
+   "atencao": 0.653,
    "disputa": 0.08,
-   "indice": 55,
+   "indice": 48,
    "data": "2026-12-04",
    "nome": null,
    "partidos": [
@@ -1541,115 +1370,281 @@
    }
   },
   {
-   "id": "749470",
-   "titulo": "PL 8085/2014",
-   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro, para instituir a obrigatoriedade da prática de direção veicular em vias públicas para fins de formação de condutores.",
+   "id": "2234260",
+   "titulo": "PL 6461/2019",
+   "ementa": "Institui o Estatuto do Aprendiz e dá outras providências.",
    "placar": [
-    221,
-    129
+    252,
+    161
    ],
-   "votacoes": 1,
-   "dividido": false,
+   "votacoes": 3,
+   "dividido": true,
    "aprovada": false,
-   "noticias": 6,
-   "atencao": 0.524,
-   "disputa": 0.409,
-   "indice": 49,
-   "data": "2026-12-17",
+   "noticias": 2,
+   "atencao": 0.289,
+   "disputa": 0.81,
+   "indice": 45,
+   "data": "2026-12-16",
    "nome": null,
    "partidos": [
     [
      "PL",
-     63,
-     2
+     2,
+     75
     ],
     [
      "PT",
-     2,
-     46
-    ],
-    [
-     "UNIÃO",
-     30,
-     7
-    ],
-    [
-     "PP",
-     29,
-     2
+     57,
+     0
     ],
     [
      "REPUBLICANOS",
-     28,
-     2
+     5,
+     32
+    ],
+    [
+     "PP",
+     23,
+     13
+    ],
+    [
+     "UNIÃO",
+     23,
+     11
     ],
     [
      "PSD",
-     11,
-     17
+     26,
+     6
     ],
     [
      "MDB",
-     14,
-     7
+     23,
+     4
     ],
     [
      "PODE",
      15,
-     1
-    ],
-    [
-     "PSB",
-     5,
-     8
-    ],
-    [
-     "PCdoB",
-     0,
-     11
-    ],
-    [
-     "PSOL",
-     0,
-     11
+     5
     ],
     [
      "PSDB",
-     8,
-     2
-    ],
-    [
-     "PDT",
-     4,
+     14,
      3
     ],
     [
-     "NOVO",
-     4,
-     1
+     "PSB",
+     14,
+     0
+    ],
+    [
+     "PDT",
+     11,
+     0
+    ],
+    [
+     "PSOL",
+     10,
+     0
+    ],
+    [
+     "PCdoB",
+     10,
+     0
     ],
     [
      "AVANTE",
-     3,
-     2
-    ],
-    [
-     "PV",
-     0,
-     4
-    ],
-    [
-     "PRD",
-     1,
-     1
-    ],
-    [
-     "REDE",
-     0,
+     5,
      2
     ],
     [
      "SOLIDARIEDADE",
+     4,
+     1
+    ],
+    [
+     "PV",
+     5,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     4
+    ],
+    [
+     "REDE",
+     4,
+     0
+    ],
+    [
+     "CIDADANIA",
+     1,
+     2
+    ],
+    [
+     "PRD",
+     0,
+     2
+    ],
+    [
+     "MISSÃO",
+     0,
+     1
+    ]
+   ],
+   "nomes": {
+    "direita": [
+     [
+      "Nikolas Ferreira",
+      "PL-MG",
+      "Não"
+     ],
+     [
+      "André Fernandes",
+      "PL-CE",
+      "Não"
+     ],
+     [
+      "Julia Zanatta",
+      "PL-SC",
+      "Não"
+     ],
+     [
+      "Kim Kataguiri",
+      "MISSÃO-SP",
+      "Não"
+     ]
+    ],
+    "esquerda": [
+     [
+      "Erika Hilton",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Sâmia Bomfim",
+      "PSOL-SP",
+      "Sim"
+     ],
+     [
+      "Tabata Amaral",
+      "PSB-SP",
+      "Sim"
+     ],
+     [
+      "Fernanda Melchionna",
+      "PSOL-RS",
+      "Sim"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "2579088",
+   "titulo": "PLP 226/2025",
+   "ementa": "Altera a Lei Complementar n.º 210, de 25 de novembro de 2024, que dispõe sobre a proposição e a execução de emendas parlamentares na lei orçamentária anual; e dá outras providências.",
+   "placar": [
+    400,
+    13
+   ],
+   "votacoes": 2,
+   "dividido": false,
+   "aprovada": false,
+   "noticias": 8,
+   "atencao": 0.577,
+   "disputa": 0.111,
+   "indice": 44,
+   "data": "2026-12-21",
+   "nome": null,
+   "partidos": [
+    [
+     "PL",
+     77,
+     6
+    ],
+    [
+     "PT",
+     51,
+     0
+    ],
+    [
+     "UNIÃO",
+     43,
+     0
+    ],
+    [
+     "PSD",
+     42,
+     0
+    ],
+    [
+     "PP",
+     33,
+     1
+    ],
+    [
+     "REPUBLICANOS",
+     33,
+     1
+    ],
+    [
+     "MDB",
+     31,
+     0
+    ],
+    [
+     "PODE",
+     25,
+     1
+    ],
+    [
+     "PSB",
+     14,
+     0
+    ],
+    [
+     "PCdoB",
+     11,
+     0
+    ],
+    [
+     "PSDB",
+     11,
+     0
+    ],
+    [
+     "PSOL",
+     8,
+     0
+    ],
+    [
+     "PV",
+     6,
+     0
+    ],
+    [
+     "PDT",
+     6,
+     0
+    ],
+    [
+     "AVANTE",
+     3,
+     0
+    ],
+    [
+     "NOVO",
+     0,
+     3
+    ],
+    [
+     "SOLIDARIEDADE",
+     2,
+     1
+    ],
+    [
+     "REDE",
      2,
      0
     ],
@@ -1659,7 +1654,7 @@
      0
     ],
     [
-     "CIDADANIA",
+     "PRD",
      1,
      0
     ]
@@ -1668,8 +1663,8 @@
     "direita": [
      [
       "Nikolas Ferreira",
-      "",
-      "não votou"
+      "PL-MG",
+      "Sim"
      ],
      [
       "André Fernandes",
@@ -1678,8 +1673,8 @@
      ],
      [
       "Julia Zanatta",
-      "PL-SC",
-      "Sim"
+      "",
+      "não votou"
      ],
      [
       "Kim Kataguiri",
@@ -1691,22 +1686,22 @@
      [
       "Erika Hilton",
       "PSOL-SP",
-      "Não"
+      "Sim"
      ],
      [
       "Sâmia Bomfim",
       "PSOL-SP",
-      "Não"
+      "Sim"
      ],
      [
       "Tabata Amaral",
       "PSB-SP",
-      "Não"
+      "Sim"
      ],
      [
       "Fernanda Melchionna",
-      "PSOL-RS",
-      "Não"
+      "",
+      "não votou"
      ]
     ]
    }
